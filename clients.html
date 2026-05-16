@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="stylesheet" href="style.css">
+    <title>Clients</title>
+</head>
+<body>
+    <nav>
+    <a href="index.html">Dashboard</a>
+    <a href="clients.html">Clients</a>
+    <a href="invoices.html">Invoices</a>
+</nav>
+    <h1>Clients Management</h1>
+    <form id="clientForm">
+        <input type="text" id = "name" placeholder="Client's Name" required>
+        <input type="email" id="email" placeholder="Email" required>
+        <input type="text" id="company" placeholder="Company" >
+        <textarea placeholder="Notes" id="notes"></textarea>
+
+        <button type="submit">Add Client</button>
+    </form>
+<button id="sortBtn"> Sort Clients A-Z </button>
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Company</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="clientList"></tbody>
+    </table>
+
+    <script type="module" src="js/clients.js"></script> <!-- here type = module because our project requires ES6 module to export or import in javaScript -->
+</body>
+
+</html>
